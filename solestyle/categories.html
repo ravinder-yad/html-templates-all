@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | Stride Premium Footwear</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 60px 0;
+        }
+
+        .cat-card {
+            position: relative;
+            height: 400px;
+            border-radius: 30px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 40px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .cat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            z-index: 1;
+        }
+
+        .cat-card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.6s;
+        }
+
+        .cat-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .cat-info {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cat-info h2 {
+            font-size: 32px;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .cat-info p {
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        @media (max-width: 900px) {
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Promotion Banner -->
+    <div class="promo-banner">
+        <p>Free shipping on orders over $75 | Use code <strong>STRIDE20</strong> for 20% off your first order</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="logo d-flex align-items-center">
+                <a href="index.html"
+                    style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:12px;">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span>Stride</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="d-flex">
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html" class="active">Categories</a></li>
+                    <li><a href="new-arrivals.html">New Arrivals</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions d-flex align-items-center">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <div class="cart-container">
+                    <a href="#"><i class="fas fa-shopping-bag"></i></a>
+                    <span class="cart-badge">2</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Page Header -->
+        <div class="page-hero">
+            <span class="tag">Collection</span>
+            <h1>Browse Categories</h1>
+        </div>
+
+        <div class="category-grid">
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800" alt="Running">
+                <div class="cat-info">
+                    <p>Performance</p>
+                    <h2>Running</h2>
+                </div>
+            </a>
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=800" alt="Lifestyle">
+                <div class="cat-info">
+                    <p>Daily Wear</p>
+                    <h2>Lifestyle</h2>
+                </div>
+            </a>
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1512374382149-433a72b75d91?q=80&w=800" alt="Basketball">
+                <div class="cat-info">
+                    <p>On Court</p>
+                    <h2>Basketball</h2>
+                </div>
+            </a>
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=800" alt="Training">
+                <div class="cat-info">
+                    <p>Gym Floor</p>
+                    <h2>Training</h2>
+                </div>
+            </a>
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=800" alt="Athletic">
+                <div class="cat-info">
+                    <p>Special Edition</p>
+                    <h2>High End</h2>
+                </div>
+            </a>
+            <a href="shop.html" class="cat-card">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=800" alt="Skateboarding">
+                <div class="cat-info">
+                    <p>Canvas</p>
+                    <h2>Skate</h2>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo d-flex align-items-center">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span style="font-size: 32px; font-weight: 800;">Stride</span>
+                </div>
+                <p>Premium footwear for every step of your journey. Experience the perfect blend of style, comfort, and
+                    performance.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                    <li><a href="shop.html">Bestsellers</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2024 Stride Premium Footwear. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

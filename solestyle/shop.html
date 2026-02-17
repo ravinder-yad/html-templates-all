@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Stride Premium Footwear</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .shop-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .filter-sidebar {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            padding: 30px;
+            border-radius: 20px;
+            height: fit-content;
+        }
+
+        .filter-group {
+            margin-bottom: 30px;
+        }
+
+        .filter-group h4 {
+            margin-bottom: 15px;
+            font-size: 16px;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 10px;
+        }
+
+        .filter-list {
+            list-style: none;
+        }
+
+        .filter-list li {
+            margin-bottom: 10px;
+            color: var(--text-grey);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .filter-list li:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 900px) {
+            .shop-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Promotion Banner -->
+    <div class="promo-banner">
+        <p>Free shipping on orders over $75 | Use code <strong>STRIDE20</strong> for 20% off your first order</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="logo d-flex align-items-center">
+                <a href="index.html"
+                    style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:12px;">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span>Stride</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="d-flex">
+                    <li><a href="shop.html" class="active">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="new-arrivals.html">New Arrivals</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions d-flex align-items-center">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="far fa-heart"></i></a>
+                <div class="cart-container">
+                    <a href="#"><i class="fas fa-shopping-bag"></i></a>
+                    <span class="cart-badge">2</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Page Header -->
+        <div class="page-hero">
+            <span class="tag">Explore</span>
+            <h1>All Products</h1>
+            <p style="color: var(--text-grey);">Showing 1-12 of 300+ results</p>
+        </div>
+
+        <div class="shop-layout">
+            <aside class="filter-sidebar">
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <ul class="filter-list">
+                        <li>Running Shoes</li>
+                        <li>Basketball</li>
+                        <li>Training & Gym</li>
+                        <li>Lifestyle</li>
+                        <li>Sandals</li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <ul class="filter-list">
+                        <li>Under $50</li>
+                        <li>$50 - $100</li>
+                        <li>$100 - $150</li>
+                        <li>$150+</li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h4>Brand</h4>
+                    <ul class="filter-list">
+                        <li>Nike</li>
+                        <li>Adidas</li>
+                        <li>Puma</li>
+                        <li>Jordan</li>
+                        <li>New Balance</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800" alt="Nike Zoom">
+                    </div>
+                    <h3>Air Max Alpha</h3>
+                    <p class="price">$140.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+                <!-- Product Card 2 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800"
+                            alt="Adidas Ultra">
+                    </div>
+                    <h3>Ultraboost 22</h3>
+                    <p class="price">$180.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+                <!-- Product Card 3 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800"
+                            alt="Puma Cali">
+                    </div>
+                    <h3>Puma Cali Sport</h3>
+                    <p class="price">$90.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+                <!-- Product Card 4 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=800" alt="Vans">
+                    </div>
+                    <h3>Old Skool Canvas</h3>
+                    <p class="price">$65.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+                <!-- Product Card 5 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=800" alt="Converse">
+                    </div>
+                    <h3>Chuck Taylor All Star</h3>
+                    <p class="price">$55.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+                <!-- Product Card 6 -->
+                <a href="product-details.html" class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1512374382149-433a72b75d91?q=80&w=800" alt="Jordan">
+                    </div>
+                    <h3>Air Jordan 1 Low</h3>
+                    <p class="price">$110.00</p>
+                    <div class="btn-primary">View Details</div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo d-flex align-items-center">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span style="font-size: 32px; font-weight: 800;">Stride</span>
+                </div>
+                <p>Premium footwear for every step of your journey. Experience the perfect blend of style, comfort, and
+                    performance.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                    <li><a href="shop.html">Bestsellers</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2024 Stride Premium Footwear. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

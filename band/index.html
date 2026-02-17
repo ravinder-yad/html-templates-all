@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Band | Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <div class="nav-links">
+            <a href="#home" class="nav-item">HOME</a>
+            <a href="#band" class="nav-item">BAND</a>
+            <a href="#tour" class="nav-item">TOUR</a>
+            <a href="#contact" class="nav-item">CONTACT</a>
+            <div class="dropdown">
+                <button class="dropbtn">MORE <i class="fa fa-caret-down"></i></button>
+                <div class="dropdown-content">
+                    <a href="#">Merchandise</a>
+                    <a href="#">Extras</a>
+                    <a href="#">Media</a>
+                </div>
+            </div>
+        </div>
+        <a href="javascript:void(0);" class="search-icon"><i class="fa fa-search"></i></a>
+        <label for="nav-toggle" class="menu-icon"><i class="fa fa-bars"></i></label>
+    </nav>
+
+    <!-- Hero Section (CSS-only Slideshow) -->
+    <section id="home" class="hero">
+        <div class="slideshow">
+            <div class="slide slide1">
+                <img src="https://www.w3schools.com/w3css/img_la.jpg" alt="LA">
+                <div class="text-block">
+                    <h3>Los Angeles</h3>
+                    <p>We had the best time playing at Venice Beach!</p>
+                </div>
+            </div>
+            <div class="slide slide2">
+                <img src="https://www.w3schools.com/w3css/img_ny.jpg" alt="NY">
+                <div class="text-block">
+                    <h3>New York</h3>
+                    <p>The atmosphere in New York is lorem ipsum.</p>
+                </div>
+            </div>
+            <div class="slide slide3">
+                <img src="https://www.w3schools.com/w3css/img_chicago.jpg" alt="Chicago">
+                <div class="text-block">
+                    <h3>Chicago</h3>
+                    <p>Thank you, Chicago - A night we won't forget.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Band Section -->
+    <section id="band" class="content-section">
+        <h2 class="section-title">THE BAND</h2>
+        <p class="section-subtitle"><i>We love music</i></p>
+        <p class="about-text">
+            We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit
+            in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+            proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        </p>
+        <div class="members-grid">
+            <div class="member-card">
+                <p>Name</p>
+                <img src="https://www.w3schools.com/w3css/img_bandmember.jpg" alt="Member" class="member-img">
+            </div>
+            <div class="member-card">
+                <p>Name</p>
+                <img src="https://www.w3schools.com/w3css/img_bandmember.jpg" alt="Member" class="member-img">
+            </div>
+            <div class="member-card">
+                <p>Name</p>
+                <img src="https://www.w3schools.com/w3css/img_bandmember.jpg" alt="Member" class="member-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Section -->
+    <section id="tour" class="tour-section">
+        <div class="content-section">
+            <h2 class="section-title text-white">TOUR DATES</h2>
+            <p class="section-subtitle text-white"><i>Remember to book your tickets!</i></p>
+
+            <ul class="ticket-list">
+                <li>September <span class="sold-out">Sold out</span></li>
+                <li>October <span class="sold-out">Sold out</span></li>
+                <li>November <span class="ticket-count">3</span></li>
+            </ul>
+
+            <div class="tour-grid">
+                <div class="tour-card">
+                    <img src="https://www.w3schools.com/w3css/img_newyork.jpg" alt="New York">
+                    <div class="tour-card-body">
+                        <p><b>New York</b></p>
+                        <p class="tour-date">Fri 27 Nov 2016</p>
+                        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                        <a href="#ticketModal" class="btn-buy">Buy Tickets</a>
+                    </div>
+                </div>
+                <div class="tour-card">
+                    <img src="https://www.w3schools.com/w3css/img_paris.jpg" alt="Paris">
+                    <div class="tour-card-body">
+                        <p><b>Paris</b></p>
+                        <p class="tour-date">Sat 28 Nov 2016</p>
+                        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                        <a href="#ticketModal" class="btn-buy">Buy Tickets</a>
+                    </div>
+                </div>
+                <div class="tour-card">
+                    <img src="https://www.w3schools.com/w3css/img_sanfran.jpg" alt="San Francisco">
+                    <div class="tour-card-body">
+                        <p><b>San Francisco</b></p>
+                        <p class="tour-date">Sun 29 Nov 2016</p>
+                        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                        <a href="#ticketModal" class="btn-buy">Buy Tickets</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticket Modal (CSS-only using :target) -->
+    <div id="ticketModal" class="modal">
+        <div class="modal-content animate-top">
+            <header class="modal-header">
+                <a href="#tour" class="close-btn">&times;</a>
+                <h2><i class="fa fa-suitcase"></i> Tickets</h2>
+            </header>
+            <div class="modal-body">
+                <p><label><i class="fa fa-shopping-cart"></i> Tickets, $15 per person</label></p>
+                <input type="text" placeholder="How many?">
+                <p><label><i class="fa fa-user"></i> Send To</label></p>
+                <input type="text" placeholder="Enter email">
+                <button class="btn-pay">PAY <i class="fa fa-check"></i></button>
+            </div>
+            <footer class="modal-footer">
+                <a href="#tour" class="btn-close">Close <i class="fa fa-remove"></i></a>
+                <p class="need-help">Need <a href="#">help?</a></p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content-section">
+        <h2 class="section-title">CONTACT</h2>
+        <p class="section-subtitle"><i>Fan? Drop a note!</i></p>
+
+        <div class="contact-row">
+            <div class="contact-info">
+                <p><i class="fa fa-map-marker"></i> Chicago, US</p>
+                <p><i class="fa fa-phone"></i> Phone: +00 151515</p>
+                <p><i class="fa fa-envelope"></i> Email: mail@mail.com</p>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <div class="form-row">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <input type="text" placeholder="Message" required>
+                    <button type="submit" class="btn-send">SEND</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="map-section">
+        <img src="https://www.w3schools.com/w3css/map.jpg" alt="Map">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-icons">
+            <i class="fa fa-facebook-official"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-snapchat"></i>
+            <i class="fa fa-pinterest-p"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Powered by <a href="#">w3.css</a></p>
+    </footer>
+
+</body>
+
+</html>

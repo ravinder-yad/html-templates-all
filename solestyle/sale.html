@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale | Stride Premium Footwear</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .sale-hero {
+            background: var(--primary);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            border-radius: 40px;
+            margin-top: 40px;
+        }
+
+        .sale-hero h1 {
+            font-size: 80px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        .discount-tag {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-weight: 800;
+            z-index: 10;
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: var(--text-grey);
+            font-size: 16px;
+            margin-right: 10px;
+        }
+
+        .new-price {
+            color: var(--primary);
+            font-size: 24px;
+            font-weight: 800;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Promotion Banner -->
+    <div class="promo-banner">
+        <p>Free shipping on orders over $75 | Use code <strong>STRIDE20</strong> for 20% off your first order</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="logo d-flex align-items-center">
+                <a href="index.html"
+                    style="text-decoration:none; color:inherit; display:flex; align-items:center; gap:12px;">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span>Stride</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="d-flex">
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="new-arrivals.html">New Arrivals</a></li>
+                    <li><a href="sale.html" class="active">Sale</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions d-flex align-items-center">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <div class="cart-container">
+                    <a href="#"><i class="fas fa-shopping-bag"></i></a>
+                    <span class="cart-badge">2</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Sale Header -->
+        <div class="sale-hero">
+            <p style="font-weight: 700; letter-spacing: 5px;">LIMITED TIME OFFER</p>
+            <h1>FLASH SALE</h1>
+            <p style="font-weight: 600; font-size: 20px;">SAVE UP TO 60% ON SELECTED STYLES</p>
+        </div>
+
+        <section style="padding: 100px 0;">
+            <div class="product-grid">
+                <!-- Sale Card 1 -->
+                <a href="product-details.html" class="product-card" style="border-color: var(--primary);">
+                    <div class="discount-tag">-40%</div>
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800" alt="Sale Item">
+                    </div>
+                    <h3>Nike Free Run 5.0</h3>
+                    <div>
+                        <span class="old-price">$120</span>
+                        <span class="new-price">$72.00</span>
+                    </div>
+                    <div class="btn-primary" style="margin-top: 20px;">Buy Deals</div>
+                </a>
+                <!-- Sale Card 2 -->
+                <a href="product-details.html" class="product-card" style="border-color: var(--primary);">
+                    <div class="discount-tag">-50%</div>
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800"
+                            alt="Sale Item">
+                    </div>
+                    <h3>Adidas Pureboost</h3>
+                    <div>
+                        <span class="old-price">$140</span>
+                        <span class="new-price">$70.00</span>
+                    </div>
+                    <div class="btn-primary" style="margin-top: 20px;">Buy Deals</div>
+                </a>
+                <!-- Sale Card 3 -->
+                <a href="product-details.html" class="product-card" style="border-color: var(--primary);">
+                    <div class="discount-tag">-30%</div>
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800"
+                            alt="Sale Item">
+                    </div>
+                    <h3>Puma RS-X3</h3>
+                    <div>
+                        <span class="old-price">$110</span>
+                        <span class="new-price">$77.00</span>
+                    </div>
+                    <div class="btn-primary" style="margin-top: 20px;">Buy Deals</div>
+                </a>
+                <!-- Sale Card 4 -->
+                <a href="product-details.html" class="product-card" style="border-color: var(--primary);">
+                    <div class="discount-tag">-45%</div>
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=800"
+                            alt="Sale Item">
+                    </div>
+                    <h3>Vans Classic</h3>
+                    <div>
+                        <span class="old-price">$65</span>
+                        <span class="new-price">$36.00</span>
+                    </div>
+                    <div class="btn-primary" style="margin-top: 20px;">Buy Deals</div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo d-flex align-items-center">
+                    <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+                    <span style="font-size: 32px; font-weight: 800;">Stride</span>
+                </div>
+                <p>Premium footwear for every step of your journey. Experience the perfect blend of style, comfort, and
+                    performance.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                    <li><a href="shop.html">Bestsellers</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2024 Stride Premium Footwear. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

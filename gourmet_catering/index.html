@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Catering | Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar (Sits on top) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Gourmet Catering</a>
+            <!-- Right-sided navbar links. Hide them on small screens -->
+            <div class="nav-links">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#menu" class="nav-item">Menu</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header id="home" class="header">
+        <img src="https://www.w3schools.com/w3css/img_hamburger.jpg" alt="Hamburger" class="header-img">
+        <div class="header-display-bottomleft">
+            <h1>Le Gourmet</h1>
+        </div>
+    </header>
+
+    <!-- Page content -->
+    <div class="content">
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="row">
+                <div class="col-half padding-large">
+                    <img src="https://www.w3schools.com/w3css/img_tablesetting2.jpg" class="responsive-img opacity-min"
+                        alt="Table Setting">
+                </div>
+
+                <div class="col-half padding-large">
+                    <h1 class="center">About Catering</h1><br>
+                    <h5 class="center">Tradition since 1889</h5>
+                    <p class="large">The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet,
+                        consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                        voluptate velit esse cillum dolore eu fugiat nulla pariatur. We only use <span
+                            class="light-grey">seasonal</span> ingredients.</p>
+                    <p class="large text-grey">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                        deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                        ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Menu Section -->
+        <section id="menu" class="section-padding">
+            <div class="row">
+                <div class="col-half padding-large">
+                    <h1 class="center">Our Menu</h1><br>
+                    <h4>Bread Basket</h4>
+                    <p class="text-grey">Assortment of fresh baked fruit breads and muffins 5.50</p><br>
+
+                    <h4>Honey Vanilla Fresh Fruit Salad</h4>
+                    <p class="text-grey">Seasonal fresh fruit, drizzled with a honey vanilla yogurt dressing 7.00</p>
+                    <br>
+
+                    <h4>Belgian Waffle</h4>
+                    <p class="text-grey">Vanilla flavored batter with malted flour 7.50</p><br>
+
+                    <h4>Scrambled eggs</h4>
+                    <p class="text-grey">Scrambled eggs, roasted red pepper and garlic, with out fresh made hot coffee
+                        7.50</p><br>
+
+                    <h4>Blueberry Pancakes</h4>
+                    <p class="text-grey">With syrup, butter and lots of berries 8.50</p>
+                </div>
+
+                <div class="col-half padding-large">
+                    <img src="https://www.w3schools.com/w3css/img_coffeeconceit.jpg" class="responsive-img opacity-min"
+                        alt="Menu">
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <h1>Contact</h1><br>
+            <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater
+                the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact
+                us.</p>
+            <p class="text-blue-grey large"><b>Catering Service, 42nd Living St, 43043 New York, NY</b></p>
+            <p>You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a
+                message here:</p>
+            <form action="/action_page.php" target="_blank">
+                <p><input class="input" type="text" placeholder="Name" required name="Name"></p>
+                <p><input class="input" type="number" placeholder="How many people" required name="People"></p>
+                <p><input class="input" type="datetime-local" placeholder="Date and time" required name="date"
+                        value="2020-11-16T20:00"></p>
+                <p><input class="input" type="text" placeholder="Message \ Special requirements" required
+                        name="Message"></p>
+                <p><button class="btn-black" type="submit">SEND MESSAGE</button></p>
+            </form>
+        </section>
+
+        <!-- End page content -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Powered by <a href="#" title="W3.CSS" target="_blank">w3.css</a></p>
+    </footer>
+
+</body>
+
+</html>
